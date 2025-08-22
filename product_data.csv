@@ -1,0 +1,101 @@
+Product_ID,price,stock_quantity,Product_name,Product_categories
+1,112.45,69,Banana,Nutrition
+2,15.44,198,Jump Rope,Accessories
+3,75.89,14,Banana,Nutrition
+4,136.54,168,Energy Gel,Nutrition
+5,40.19,176,Protein Bar,Nutrition
+6,7.08,171,Banana,Nutrition
+7,136.18,34,Protein Bar,Nutrition
+8,93.63,161,Energy Gel,Nutrition
+9,123.58,37,Vitamin Drink,Nutrition
+10,77.09,167,Vitamin Drink,Nutrition
+11,14.15,61,Running Shoes,Apparel
+12,53.91,198,Sport Bra,Apparel
+13,63.29,40,Water Bottle,Accessories
+14,88.52,45,Water Bottle,Accessories
+15,126.28,64,Workout T-shirt,Apparel
+16,11.61,54,Sweat Towel,Accessories
+17,14.17,80,Workout T-shirt,Apparel
+18,114.84,53,Banana,Nutrition
+19,58.64,52,Fitness Tracker,Electronics
+20,40.33,158,Energy Gel,Nutrition
+21,24.34,171,Protein Bar,Nutrition
+22,59.54,50,Resistance Band,Accessories
+23,132.55,30,Protein Bar,Nutrition
+24,6.05,32,Protein Bar,Nutrition
+25,99.5,82,Fitness Tracker,Electronics
+26,105.56,131,Sport Bra,Apparel
+27,23.4,46,Fitness Tracker,Electronics
+28,44.29,125,Water Bottle,Accessories
+29,39.69,54,Sport Bra,Apparel
+30,105.29,162,Resistance Band,Accessories
+31,108.99,166,Banana,Nutrition
+32,95.94,87,Vitamin Drink,Nutrition
+33,65.72,152,Workout T-shirt,Apparel
+34,32.83,145,Running Shoes,Apparel
+35,94.74,148,Vitamin Drink,Nutrition
+36,36.8,170,Yoga Mat,Accessories
+37,35.18,23,Water Bottle,Accessories
+38,21.34,48,Running Shoes,Apparel
+39,127.35,131,Water Bottle,Accessories
+40,30.57,181,Energy Gel,Nutrition
+41,11.25,175,Jump Rope,Accessories
+42,46.33,121,Workout T-shirt,Apparel
+43,53.47,126,Gym Gloves,Accessories
+44,20.14,23,Protein Bar,Nutrition
+45,82.92,50,Jump Rope,Accessories
+46,9.21,141,Sweat Towel,Accessories
+47,15.27,70,Vitamin Drink,Nutrition
+48,69.5,158,Fitness Tracker,Electronics
+49,65.76,183,Workout T-shirt,Apparel
+50,52.22,38,Jump Rope,Accessories
+51,38.03,70,Workout T-shirt,Apparel
+52,64.83,61,Fitness Tracker,Electronics
+53,134.25,28,Sport Bra,Apparel
+54,89.84,23,Energy Gel,Nutrition
+55,68.2,65,Jump Rope,Accessories
+56,93.37,55,Jump Rope,Accessories
+57,59.16,127,Sport Bra,Apparel
+58,33.15,101,Fitness Tracker,Electronics
+59,34.32,42,Gym Gloves,Accessories
+60,105.37,25,Protein Bar,Nutrition
+61,24.79,129,Gym Gloves,Accessories
+62,65.64,97,Energy Gel,Nutrition
+63,133.53,164,Running Shoes,Apparel
+64,119.48,173,Banana,Nutrition
+65,136.31,157,Resistance Band,Accessories
+66,128.98,32,Yoga Mat,Accessories
+67,129.26,135,Sport Bra,Apparel
+68,149.37,161,Massage Ball,Accessories
+69,126.36,81,Energy Gel,Nutrition
+70,110.85,198,Protein Bar,Nutrition
+71,40.76,93,Massage Ball,Accessories
+72,89.02,161,Sport Bra,Apparel
+73,137.49,11,Banana,Nutrition
+74,147.13,20,Sport Bra,Apparel
+75,111.35,139,Energy Gel,Nutrition
+76,66.73,110,Protein Bar,Nutrition
+77,122.41,188,Energy Gel,Nutrition
+78,19.21,136,Massage Ball,Accessories
+79,17.05,13,Running Shoes,Apparel
+80,111.11,65,Fitness Tracker,Electronics
+81,56.97,71,Banana,Nutrition
+82,149.85,14,Water Bottle,Accessories
+83,102.01,51,Energy Gel,Nutrition
+84,71.6,156,Fitness Tracker,Electronics
+85,89.63,126,Fitness Tracker,Electronics
+86,116.92,190,Energy Gel,Nutrition
+87,31.82,104,Sport Bra,Apparel
+88,72.32,172,Water Bottle,Accessories
+89,129.76,28,Protein Bar,Nutrition
+90,134.55,95,Sport Bra,Apparel
+91,9.74,119,Yoga Mat,Accessories
+92,44.12,166,Sweat Towel,Accessories
+93,88.41,63,Yoga Mat,Accessories
+94,104.28,168,Sweat Towel,Accessories
+95,53.68,24,Jump Rope,Accessories
+96,142.07,182,Yoga Mat,Accessories
+97,133.76,38,Workout T-shirt,Apparel
+98,58.01,168,Sport Bra,Apparel
+99,58.01,54,Protein Bar,Nutrition
+100,86.02,27,Water Bottle,Accessories

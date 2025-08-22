@@ -1,0 +1,101 @@
+class_ID,class_name,class_type,schedule_time,duration_minutes,max_participants,instructor_ID
+1,Trail Running,Trail Running Chair,2025-12-26 14:00:00,30,23,28
+2,Family Yoga,Family Yoga Beginner,2025-10-17 15:00:00,45,22,85
+3,Barbell,Barbell Intermediate,2025-10-01 07:00:00,30,28,88
+4,Pilates,Pilates Adults,2025-11-17 15:00:00,75,16,5
+5,Cross Training,Cross Training Advanced,2025-09-28 11:00:00,60,22,51
+6,Spin,Spin Chair,2025-10-26 06:00:00,75,12,32
+7,Indoor Walking,Indoor Walking Seniors,2025-09-03 06:00:00,90,20,107
+8,Spin,Spin Adults,2025-08-04 12:00:00,30,28,115
+9,Cross Training,Cross Training Soft,2025-12-07 20:00:00,75,14,138
+10,Zumba,Zumba Seniors,2025-07-07 08:00:00,75,21,15
+11,Zumba,Zumba Beginner,2025-08-22 12:00:00,60,23,53
+12,Senior Club,Senior Club Chair,2025-09-03 10:00:00,45,16,58
+13,Yoga,Yoga Beginner,2025-12-12 17:00:00,90,22,109
+14,Zumba,Zumba Beginner,2025-11-27 18:00:00,90,25,23
+15,Gym,Gym Seniors,2025-12-26 11:00:00,75,14,105
+16,Yoga,Yoga Advanced,2025-09-21 10:00:00,90,24,53
+17,Family Yoga,Family Yoga Intermediate,2025-08-20 07:00:00,90,27,55
+18,Yoga,Yoga Beginner,2025-12-07 08:00:00,30,14,32
+19,Plaza Strength,Plaza Strength Chair,2025-12-04 18:00:00,75,15,68
+20,Barbell,Barbell Advanced,2025-09-26 15:00:00,60,16,33
+21,Zumba,Zumba Beginner,2025-10-07 06:00:00,75,22,37
+22,Power Hour,Power Hour Intermediate,2025-08-22 15:00:00,90,25,70
+23,HIIT,HIIT Soft,2025-11-11 06:00:00,30,21,94
+24,Barbell,Barbell Chair,2025-12-23 13:00:00,90,25,150
+25,Coreflex,Coreflex Soft,2025-10-06 11:00:00,30,10,49
+26,Family Yoga,Family Yoga Seniors,2025-07-18 06:00:00,90,20,44
+27,Plaza Strength,Plaza Strength Seniors,2025-12-27 12:00:00,60,29,22
+28,Family Yoga,Family Yoga Intermediate,2025-09-12 19:00:00,90,10,70
+29,Cross Training,Cross Training Chair,2025-09-25 13:00:00,45,26,28
+30,Step,Step Beginner,2025-08-25 16:00:00,45,13,10
+31,Barbell,Barbell Soft,2025-08-24 15:00:00,90,26,120
+32,Zumba,Zumba Soft,2025-07-16 18:00:00,60,10,5
+33,Indoor Walking,Indoor Walking Soft,2025-11-06 10:00:00,45,13,97
+34,Indoor Walking,Indoor Walking Seniors,2025-07-08 18:00:00,60,28,91
+35,Yoga,Yoga Kids,2025-11-01 07:00:00,75,18,54
+36,Gym,Gym Seniors,2025-11-01 14:00:00,30,20,126
+37,Gym,Gym Advanced,2025-09-07 10:00:00,75,29,135
+38,Barbell,Barbell Kids,2025-09-28 19:00:00,90,25,92
+39,Plaza Strength,Plaza Strength Soft,2025-09-22 13:00:00,60,16,29
+40,Power Hour,Power Hour Seniors,2025-10-07 14:00:00,75,10,133
+41,Pilates,Pilates Advanced,2025-07-02 18:00:00,60,15,126
+42,Gym,Gym Seniors,2025-07-12 20:00:00,45,10,105
+43,Step,Step Advanced,2025-11-03 09:00:00,60,25,55
+44,Indoor Walking,Indoor Walking Intermediate,2025-08-02 17:00:00,30,18,42
+45,HIIT,HIIT Soft,2025-08-05 07:00:00,30,22,77
+46,Senior Club,Senior Club Adults,2025-10-11 09:00:00,60,30,130
+47,Spin,Spin Soft,2025-09-02 06:00:00,45,19,132
+48,Dance Fusion,Dance Fusion Beginner,2025-08-17 14:00:00,75,18,82
+49,Family Yoga,Family Yoga Advanced,2025-11-23 10:00:00,30,18,112
+50,Spin,Spin Adults,2025-11-06 13:00:00,60,15,17
+51,Yoga,Yoga Advanced,2025-11-04 19:00:00,75,26,130
+52,HIIT,HIIT Seniors,2025-09-24 18:00:00,75,10,25
+53,Trail Running,Trail Running Chair,2025-11-11 12:00:00,90,20,9
+54,Step,Step Soft,2025-11-27 06:00:00,45,26,37
+55,Step,Step Adults,2025-08-24 20:00:00,30,30,32
+56,Barbell,Barbell Chair,2025-12-06 06:00:00,45,23,12
+57,Spin,Spin Advanced,2025-09-15 15:00:00,90,21,69
+58,Coreflex,Coreflex Intermediate,2025-07-07 14:00:00,75,27,125
+59,Power Hour,Power Hour Kids,2025-10-26 14:00:00,75,30,85
+60,Trail Running,Trail Running Soft,2025-09-08 19:00:00,90,26,33
+61,Yoga,Yoga Adults,2025-09-14 17:00:00,30,12,98
+62,Plaza Strength,Plaza Strength Adults,2025-12-07 16:00:00,60,13,42
+63,Coreflex,Coreflex Seniors,2025-08-04 12:00:00,30,12,12
+64,Indoor Walking,Indoor Walking Intermediate,2025-12-25 07:00:00,75,24,25
+65,Yoga,Yoga Soft,2025-10-12 12:00:00,90,10,106
+66,Family Yoga,Family Yoga Soft,2025-11-15 20:00:00,30,11,138
+67,Senior Club,Senior Club Intermediate,2025-07-06 07:00:00,90,20,111
+68,Step,Step Seniors,2025-08-04 07:00:00,75,14,106
+69,Spin,Spin Advanced,2025-12-12 18:00:00,30,19,22
+70,Yoga,Yoga Advanced,2025-11-14 19:00:00,30,20,72
+71,Spin,Spin Soft,2025-10-22 07:00:00,75,25,32
+72,Plaza Strength,Plaza Strength Adults,2025-10-09 06:00:00,75,17,32
+73,Coreflex,Coreflex Adults,2025-10-21 12:00:00,60,12,33
+74,Power Hour,Power Hour Advanced,2025-11-15 14:00:00,90,22,54
+75,HIIT,HIIT Kids,2025-12-05 18:00:00,45,24,129
+76,Plaza Strength,Plaza Strength Adults,2025-09-20 15:00:00,30,15,74
+77,Indoor Walking,Indoor Walking Adults,2025-09-17 20:00:00,75,29,39
+78,Gym,Gym Seniors,2025-07-02 14:00:00,30,28,124
+79,Family Yoga,Family Yoga Adults,2025-07-15 06:00:00,45,24,85
+80,Zumba,Zumba Advanced,2025-12-15 06:00:00,30,10,22
+81,Yoga,Yoga Intermediate,2025-07-12 13:00:00,45,18,101
+82,Barbell,Barbell Chair,2025-10-01 06:00:00,45,24,86
+83,Spin,Spin Seniors,2025-12-28 10:00:00,60,18,49
+84,Gym,Gym Seniors,2025-11-19 06:00:00,90,17,10
+85,Yoga,Yoga Beginner,2025-12-26 15:00:00,30,12,67
+86,Trail Running,Trail Running Intermediate,2025-08-05 13:00:00,30,23,53
+87,Dance Fusion,Dance Fusion Beginner,2025-10-19 15:00:00,60,25,69
+88,Trail Running,Trail Running Kids,2025-08-20 10:00:00,90,29,49
+89,Trail Running,Trail Running Seniors,2025-09-02 08:00:00,30,13,129
+90,Plaza Strength,Plaza Strength Kids,2025-08-15 17:00:00,90,27,140
+91,Senior Club,Senior Club Adults,2025-10-08 06:00:00,45,12,76
+92,Cross Training,Cross Training Seniors,2025-09-12 06:00:00,30,24,92
+93,Gym,Gym Chair,2025-11-28 09:00:00,30,18,13
+94,Plaza Strength,Plaza Strength Adults,2025-08-23 14:00:00,45,10,145
+95,Senior Club,Senior Club Seniors,2025-12-27 08:00:00,60,16,52
+96,Trail Running,Trail Running Adults,2025-08-04 12:00:00,90,12,128
+97,Coreflex,Coreflex Adults,2025-09-08 06:00:00,45,21,62
+98,Barbell,Barbell Advanced,2025-08-22 13:00:00,30,14,20
+99,Spin,Spin Kids,2025-09-07 13:00:00,45,10,24
+100,Coreflex,Coreflex Beginner,2025-07-03 17:00:00,60,29,105
